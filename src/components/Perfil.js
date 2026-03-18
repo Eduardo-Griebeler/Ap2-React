@@ -8,7 +8,10 @@ function Perfil() {
 
       <h3 className="subtitulo">Sobre mim</h3>
       <p className="descricao">
-        Sou estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento web. Busco desenvolver aplicações modernas, responsivas e bem estruturadas, com atenção à usabilidade e experiência do usuário. Estou em constante aprendizado de tecnologias como HTML, CSS, JavaScript e React, com o objetivo de iniciar minha carreira como desenvolvedor front-end.
+       Sou estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento web, 
+       buscando evoluir na criação de aplicações modernas, responsivas e funcionais. 
+       Tenho interesse em desenvolver interfaces intuitivas e aprimorar constantemente 
+       minhas habilidades em tecnologias front-end.
       </p>
 
       <h3 className="subtitulo">Habilidades</h3>
