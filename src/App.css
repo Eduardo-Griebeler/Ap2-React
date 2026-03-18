@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+.titulo-principal {
+  color: #e2e8f0;
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.card {
+  background: #111827;
+  width: 100%;
+  max-width: 650px;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  text-align: center;
+  border: 1px solid #1f2937;
+}
+
+.card h2 {
+  color: #f1f5f9;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.info {
+  background: #1f2937;
+  padding: 12px;
+  border-radius: 10px;
+  margin: 10px 0;
+  color: #cbd5f5;
+  font-size: 1.05rem;
+}
+
+.subtitulo {
+  margin-top: 25px;
+  margin-bottom: 12px;
+  color: #93c5fd;
+  font-size: 1.4rem;
+}
+
+.descricao {
+  background: #1f2937;
+  padding: 15px;
+  border-radius: 10px;
+  color: #d1d5db;
+  line-height: 1.6;
+}
+
+.lista-habilidades {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.lista-habilidades li {
+  background: #1e3a8a;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 10px;
+  color: #e0f2fe;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.lista-habilidades li:hover {
+  background: #2563eb;
+  transform: scale(1.03);
+}
